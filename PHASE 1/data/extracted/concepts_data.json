@@ -1,0 +1,80 @@
+[
+  {
+    "concept": "expense_ratio",
+    "definition": "The Total Expense Ratio (TER) represents the operating expenses for managing a mutual fund scheme, charged as a percentage of the fund's daily net assets. These costs are deducted from the fund's assets before the Net Asset Value (NAV) is calculated.",
+    "key_points": [
+      "Includes management fees, administrative costs, sales and marketing expenses, and audit fees.",
+      "A lower expense ratio is generally better for investors as it typically translates to a higher NAV and better long-term returns.",
+      "The regulatory limits for TER are specified by SEBI under Regulation 52, with revisions and specific incentives for retail inflows from smaller cities.",
+      "Mutual funds are required to disclose the TER of all their schemes on their websites and AMFI's website on a daily basis."
+    ],
+    "source": "AMFI",
+    "source_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio",
+    "type": "concept"
+  },
+  {
+    "concept": "exit_load",
+    "definition": "Exit load is a fee imposed by mutual fund companies on investors when they redeem or sell their units before a pre-defined period. It is designed to discourage short-term trading and protect the interests of long-term investors.",
+    "key_points": [
+      "Expressed as a percentage of the redemption value at the time of exit.",
+      "Encourages long-term investment discipline and allows fund managers to manage the portfolio effectively without frequent redemption pressure.",
+      "Load structures vary across funds; for example, equity funds often charge for redemptions within one year, while liquid funds typically have no exit load.",
+      "Helps keep the fund's portfolio stable, which benefits all participants by reducing the impact of frequent buying and selling."
+    ],
+    "source": "SEBI Investor",
+    "source_url": "https://investor.sebi.gov.in/exit_load.html",
+    "type": "concept"
+  },
+  {
+    "concept": "riskometer",
+    "definition": "The Riskometer is a mandatory visual tool used in India to depict the level of risk associated with a mutual fund scheme. It provides a simple, snapshot view of the potential volatility and risk to the investor's principal.",
+    "key_points": [
+      "Classifies schemes into six risk levels: Low, Low to Moderate, Moderate, Moderately High, High, and Very High.",
+      "Uses a standard color-coding system (ranging from Irish Green for Low to Red for Very High) for immediate visual identification.",
+      "Risk levels are determined based on underlying assets (equity/debt/hybrid), market volatility, and credit/interest rate sensitivity.",
+      "Fund houses must display the relevant riskometer on all scheme fact sheets, advertisements, and promotional materials."
+    ],
+    "source": "SEBI Investor",
+    "source_url": "https://investor.sebi.gov.in/riskometer.html",
+    "type": "concept"
+  },
+  {
+    "concept": "benchmark",
+    "definition": "A mutual fund benchmark is a standard or reference index (like Nifty 50 or S&P BSE Sensex) used to evaluate the performance of a mutual fund scheme against the broader market or its specific category.",
+    "key_points": [
+      "SEBI mandates that every mutual fund scheme must declare a benchmark index consistent with its investment objective.",
+      "Performance must be compared using the Total Return Index (TRI) version of the benchmark, which includes both price changes and dividends.",
+      "Helps investors determine if a fund manager is generating 'alpha' (outperforming the market) or underperforming relative to the market.",
+      "Standardization across categories (Tier-1 and Tier-2 benchmarks) allows for easier relative performance comparisons by investors."
+    ],
+    "source": "SEBI / AMFI",
+    "source_url": "https://www.sebi.gov.in/legal/circulars/oct-2021/guiding-principles-for-bringing-uniformity-in-benchmarks-of-mutual-fund-schemes_53539.html",
+    "type": "concept"
+  },
+  {
+    "concept": "elss_lock_in",
+    "definition": "The Equity-Linked Savings Scheme (ELSS) lock-in is a mandatory three-year period during which an investor cannot withdraw or redeem their investment. It is the shortest lock-in period among all tax-saving options under Section 80C.",
+    "key_points": [
+      "Provides tax deductions of up to \u20b91.5 lakh per financial year under Section 80C of the Income Tax Act.",
+      "The three-year lock-in encourages a disciplined, long-term approach to equity investing, reducing the impact of short-term market noise.",
+      "In the case of a Systematic Investment Plan (SIP), each monthly installment is considered a separate investment and has its own three-year lock-in period.",
+      "After the completion of three years, investors have the flexibility to either redeem their units or continue holding them to benefit from potential long-term growth."
+    ],
+    "source": "SEBI Investor",
+    "source_url": "https://investor.sebi.gov.in/elss.html",
+    "type": "concept"
+  },
+  {
+    "concept": "investor_awareness_programme",
+    "definition": "The SEBI Investor Awareness Programme is a regulatory initiative designed to promote financial literacy and market knowledge among individual investors, empowering them to take informed financial decisions and protect their rights.",
+    "key_points": [
+      "Conducts nationwide workshops and seminars focused on money management, personal finance, and the nuances of the securities market.",
+      "Educates investors on identifying and avoiding fraudulent schemes, Ponzi schemes, and market manipulations.",
+      "Covers fundamental concepts including investor rights, responsibilities, grievance redressal mechanisms, and the risks associated with different financial products.",
+      "Collaborates with market intermediaries and educational institutions to reach diverse demographics, including grassroots communities."
+    ],
+    "source": "SEBI",
+    "source_url": "https://www.sebi.gov.in/sebi_data/attachdocs/1288676561825.pdf",
+    "type": "concept"
+  }
+]

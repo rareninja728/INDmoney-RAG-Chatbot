@@ -1,0 +1,16 @@
+source_id|url|scheme_name|document_type|source_org|last_scraped_date
+ind_overview|https://www.indmoney.com/|General|platform_overview|INDmoney|2026-03-14
+ind_mf_main|https://www.indmoney.com/mutual-funds|General|general_mf_info|INDmoney|2026-03-14
+ind_choose_mf|https://www.indmoney.com/blog/mutual-funds/how-to-choose-mutual-funds|General|educational|INDmoney|2026-03-14
+ind_hdfc_large_cap|https://www.indmoney.com/mutual-funds/hdfc-large-cap-fund-direct-plan-growth-option-2989|HDFC Large Cap Fund|scheme_details|INDmoney|2026-03-14
+ind_hdfc_flexi_cap|https://www.indmoney.com/mutual-funds/hdfc-flexi-cap-fund-direct-plan-growth-option-3184|HDFC Flexi Cap Fund|scheme_details|INDmoney|2026-03-14
+ind_hdfc_elss|https://www.indmoney.com/mutual-funds/hdfc-elss-taxsaver-direct-plan-growth-option-2685|HDFC ELSS Tax Saver|scheme_details|INDmoney|2026-03-14
+ind_hdfc_mid_cap|https://www.indmoney.com/mutual-funds/hdfc-mid-cap-fund-direct-plan-growth-option-3097|HDFC Mid Cap Fund|scheme_details|INDmoney|2026-03-14
+ind_hdfc_balanced|https://www.indmoney.com/mutual-funds/hdfc-balanced-advantage-fund-direct-plan-growth-option-4317|HDFC Balanced Advantage Fund|scheme_details|INDmoney|2026-03-14
+hdfc_factsheet_page|https://www.hdfcfund.com/mutual-funds/factsheets|General|factsheet_portal|HDFC MF|2026-03-18
+amfi_expense_ratio|https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio|General|concept_level|AMFI|2026-03-18
+sebi_exit_load|https://investor.sebi.gov.in/exit_load.html|General|concept_level|SEBI|2026-03-18
+sebi_riskometer|https://investor.sebi.gov.in/riskometer.html|General|concept_level|SEBI|2026-03-18
+sebi_benchmark|https://www.sebi.gov.in/legal/circulars/oct-2021/guiding-principles-for-bringing-uniformity-in-benchmarks-of-mutual-fund-schemes_53539.html|General|concept_level|SEBI|2026-03-18
+sebi_elss|https://investor.sebi.gov.in/elss.html|General|concept_level|SEBI|2026-03-18
+sebi_awareness|https://www.sebi.gov.in/sebi_data/attachdocs/1288676561825.pdf|General|concept_level|SEBI|2026-03-18

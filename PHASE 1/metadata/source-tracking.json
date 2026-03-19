@@ -1,0 +1,75 @@
+{
+  "phase": "Phase 1 - Data Collection & Corpus Building",
+  "collection_date": "2026-03-14",
+  "sources": [
+    {
+      "name": "INDmoney Homepage",
+      "url": "https://www.indmoney.com/",
+      "type": "platform_overview",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Platform overview and investment options"
+    },
+    {
+      "name": "INDmoney Mutual Funds",
+      "url": "https://www.indmoney.com/mutual-funds",
+      "type": "general_mf_info",
+      "last_updated": "2026-03-14",
+      "content_extracted": "How to invest, order types, SIP types, fund selection, popular funds, categories, AMCs, calculators"
+    },
+    {
+      "name": "HDFC Large Cap Fund",
+      "url": "https://www.indmoney.com/mutual-funds/hdfc-large-cap-fund-direct-plan-growth-option-2989",
+      "type": "scheme_details",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Performance, ranking, asset allocation, holdings, fund managers, AUM, FAQs"
+    },
+    {
+      "name": "HDFC Flexi Cap Fund",
+      "url": "https://www.indmoney.com/mutual-funds/hdfc-flexi-cap-fund-direct-plan-growth-option-3184",
+      "type": "scheme_details",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Performance, ranking, asset allocation, holdings, investment strategy, FAQs"
+    },
+    {
+      "name": "HDFC ELSS TaxSaver Fund",
+      "url": "https://www.indmoney.com/mutual-funds/hdfc-elss-taxsaver-direct-plan-growth-option-2685",
+      "type": "scheme_details",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Performance, ranking, asset allocation, holdings, tax benefits, lock-in period, FAQs"
+    },
+    {
+      "name": "HDFC Mid Cap Fund",
+      "url": "https://www.indmoney.com/mutual-funds/hdfc-mid-cap-fund-direct-plan-growth-option-3097",
+      "type": "scheme_details",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Performance, ranking, asset allocation, holdings, investment strategy, FAQs"
+    },
+    {
+      "name": "HDFC Balanced Advantage Fund",
+      "url": "https://www.indmoney.com/mutual-funds/hdfc-balanced-advantage-fund-direct-plan-growth-option-4317",
+      "type": "scheme_details",
+      "last_updated": "2026-03-14",
+      "content_extracted": "Performance, ranking, asset allocation, holdings, fund managers, AUM, FAQs"
+    }
+  ],
+  "schemes_covered": [
+    "hdfc-large-cap",
+    "hdfc-flexi-cap", 
+    "hdfc-elss",
+    "hdfc-mid-cap",
+    "hdfc-balanced-advantage"
+  ],
+  "data_structure": {
+    "general": "indmoney-mutual-funds-overview.md",
+    "schemes": {
+      "hdfc-large-cap": "fund-details.md",
+      "hdfc-flexi-cap": "fund-details.md",
+      "hdfc-elss": "fund-details.md", 
+      "hdfc-mid-cap": "fund-details.md",
+      "hdfc-balanced-advantage": "fund-details.md"
+    }
+  },
+  "total_files_created": 6,
+  "data_validation": "All sources verified as official INDmoney pages",
+  "next_phase": "Phase 2 - Data Processing & Knowledge Base"
+}

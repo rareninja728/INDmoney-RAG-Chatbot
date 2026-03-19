@@ -1,0 +1,57 @@
+[
+    {
+        "scheme_id": "hdfc_large_cap",
+        "scheme_name": "HDFC Large Cap Fund",
+        "expense_ratio": "Regular: 1.59%, Direct: 1.01%",
+        "exit_load": "1.00% is payable if Units Limited Healthcare Services 1.37 Options, on Page no. 103 to 105. are redeemed / switched-out within 1 year",
+        "minimum_sip": "Rs. 100",
+        "benchmark_index": "Adani Ports & Special Transport \u00a5 Dedicated Fund Manager for Overseas Investments: (TRI)",
+        "riskometer": "See Product Label (Page 120)",
+        "data_as_of": "February 2026",
+        "source_url": "https://files.hdfcfund.com/s3fs-public/2026-03/HDFC%20MF%20Factsheet%20-%20February%202026.pdf?VersionId=hkfDOf09JG6lpH5WkRma75hL2idyEtkA"
+    },
+    {
+        "scheme_id": "hdfc_flexi_cap",
+        "scheme_name": "HDFC Flexi Cap Fund",
+        "expense_ratio": "Regular: 1.34%, Direct: 0.70%",
+        "exit_load": "1.00% is payable if Units Ltd. Services 0.56 are redeemed / switched-out within 1 year",
+        "minimum_sip": "Rs. 100",
+        "benchmark_index": "Durables 0.68 REIT Realty 0.55 (TRI)",
+        "riskometer": "See Product Label (Page 120)",
+        "data_as_of": "February 2026",
+        "source_url": "https://files.hdfcfund.com/s3fs-public/2026-03/HDFC%20MF%20Factsheet%20-%20February%202026.pdf?VersionId=hkfDOf09JG6lpH5WkRma75hL2idyEtkA"
+    },
+    {
+        "scheme_id": "hdfc_elss",
+        "scheme_name": "HDFC ELSS Tax Saver",
+        "expense_ratio": "Regular: 1.70%, Direct: 1.08%",
+        "exit_load": "Nil",
+        "minimum_sip": "Rs. 100",
+        "benchmark_index": "Insurance Co Insurance 1.03 Government Securities (Central/State) (TRI)",
+        "riskometer": "See Product Label (Page 120)",
+        "data_as_of": "February 2026",
+        "source_url": "https://files.hdfcfund.com/s3fs-public/2026-03/HDFC%20MF%20Factsheet%20-%20February%202026.pdf?VersionId=hkfDOf09JG6lpH5WkRma75hL2idyEtkA"
+    },
+    {
+        "scheme_id": "hdfc_mid_cap",
+        "scheme_name": "HDFC Mid Cap Fund",
+        "expense_ratio": "Regular: 1.36%, Direct: 0.76%",
+        "exit_load": "1.00% is payable if Units Jagran Prakashan Ltd. Media 0.05 Coromandel International Fertilizers & are redeemed / switched-out within 1 year",
+        "minimum_sip": "Rs. 100",
+        "benchmark_index": "Karur Vysya Bank (TRI)",
+        "riskometer": "See Product Label (Page 120)",
+        "data_as_of": "February 2026",
+        "source_url": "https://files.hdfcfund.com/s3fs-public/2026-03/HDFC%20MF%20Factsheet%20-%20February%202026.pdf?VersionId=hkfDOf09JG6lpH5WkRma75hL2idyEtkA"
+    },
+    {
+        "scheme_id": "hdfc_balanced_advantage",
+        "scheme_name": "HDFC Balanced Advantage Fund",
+        "expense_ratio": "Regular: 1.35%, Direct: 0.77%",
+        "exit_load": null,
+        "minimum_sip": "Rs. 100",
+        "benchmark_index": " (TRI)",
+        "riskometer": "See Product Label (Page 120)",
+        "data_as_of": "February 2026",
+        "source_url": "https://files.hdfcfund.com/s3fs-public/2026-03/HDFC%20MF%20Factsheet%20-%20February%202026.pdf?VersionId=hkfDOf09JG6lpH5WkRma75hL2idyEtkA"
+    }
+]

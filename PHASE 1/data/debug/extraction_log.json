@@ -1,0 +1,43 @@
+[
+    {
+        "scheme_name": "HDFC Large Cap Fund",
+        "scheme_id": "hdfc_large_cap",
+        "status": "SUCCESS",
+        "missing_fields": [
+            "riskometer_not_in_text_layer"
+        ]
+    },
+    {
+        "scheme_name": "HDFC Flexi Cap Fund",
+        "scheme_id": "hdfc_flexi_cap",
+        "status": "SUCCESS",
+        "missing_fields": [
+            "riskometer_not_in_text_layer"
+        ]
+    },
+    {
+        "scheme_name": "HDFC ELSS Tax Saver",
+        "scheme_id": "hdfc_elss",
+        "status": "SUCCESS",
+        "missing_fields": [
+            "riskometer_not_in_text_layer"
+        ]
+    },
+    {
+        "scheme_name": "HDFC Mid Cap Fund",
+        "scheme_id": "hdfc_mid_cap",
+        "status": "SUCCESS",
+        "missing_fields": [
+            "riskometer_not_in_text_layer"
+        ]
+    },
+    {
+        "scheme_name": "HDFC Balanced Advantage Fund",
+        "scheme_id": "hdfc_balanced_advantage",
+        "status": "SUCCESS",
+        "missing_fields": [
+            "exit_load",
+            "riskometer_not_in_text_layer"
+        ]
+    }
+]
